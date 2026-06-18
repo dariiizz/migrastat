@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MigraStat UE - O systemie</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="osystemie.css">
+   <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body class="dashboard-body">
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-logo">MigraStat <span>UE</span></div>
+            <ul class="menu">
+                <li onclick="location.href='index.html'">Strona Główna</li>
+                <li onclick="location.href='obywatelstwo.html'">Obywatelstwo</li>
+                <li onclick="location.href='szlaki.html'">Szlaki Migracyjne</li>
+                <li onclick="location.href='Naturalizacja.html'">Naturalizacja</li>
+                <li class="active">O systemie</li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <div class="top-meta">
+                <div class="breadcrumbs">Strona Główna / <span>O systemie</span></div>
+            </div>
+
+            <header class="dashboard-header">
+                <h1>Architektura i Metodologia Systemu</h1>
+                <p>Dokumentacja techniczna, źródła danych oraz specyfikacja procesów ETL (Extract, Transform, Load)</p>
+            </header>
+
+            <div class="about-container">
+                
+                <div class="about-top-row">
+                    
+                    <div class="about-col">
+                        <div class="info-card">
+                            <h2>Stos Technologiczny (Tech Stack)</h2>
+                            <ul class="info-list">
+                                <li>
+                                    <strong>Backend & ETL</strong>
+                                    C# (.NET) do automatycznego pobierania i przetwarzania danych.
+                                </li>
+                                <li>
+                                    <strong>Baza danych</strong>
+                                    SQL Server do bezpiecznego magazynowania rekordów.
+                                </li>
+                                <li>
+                                    <strong>Frontend & BI</strong>
+                                    Natywny HTML/CSS/JS (Custom Wrapper) + Microsoft Power BI (Wizualizacja) + Figma (UI/UX Design).
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="about-col right">
+                        
+                        <div class="info-card">
+                            <h2>Źródła Danych (Data Sources)</h2>
+                            <p class="info-text">System bazuje na oficjalnych, zweryfikowanych zbiorach danych:</p>
+                            <ul class="info-list">
+                                <li>Eurostat API (Główne dane demograficzne).</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card">
+                            <h2>Odświeżanie Danych (ETL)</h2>
+                            <ul class="info-list">
+                                <li>Zasilanie bazy danych odbywa się poprzez dedykowaną aplikację C# (.NET) uruchamianą w trybie Na żądanie (On-Demand).</li>
+                                <li>Skrypt pobiera surowe dane z Eurostat API, wykonuje procesy czyszczenia i transformacji, a następnie bezpośrednio aktualizuje tabele w bazie SQL Server.</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div> <div class="info-card">
+                    <h2>Metryczka Projektu</h2>
+                    <div class="metryczka-grid">
+                        <div class="metryczka-item">
+                            <h3>Projekt:</h3>
+                            <p>System Monitorowania Migracji UE (MigraStat)</p>
+                        </div>
+                        <div class="metryczka-item">
+                            <h3>Kierunek:</h3>
+                            <p>Informatyka Ekonomiczna</p>
+                        </div>
+                        
+                        <div class="metryczka-item">
+                            <h3>Rok akademicki:</h3>
+                            <p>2025/2026</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div> </main>
+    </div>
+
+</body>
+</html>
