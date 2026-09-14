@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MigraStat UE - Szlaki Migracyjne</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body class="dashboard-body">
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-logo">MigraStat <span>UE</span></div>
+            <ul class="menu">
+                <li onclick="location.href='index.html'">Strona Główna</li>
+                <li onclick="location.href='obywatelstwo.html'">Obywatelstwo</li>
+                <li class="active">Szlaki Migracyjne</li>
+                <li onclick="location.href='naturalizacja.html'">Naturalizacja</li>
+                <li onclick="location.href='osystemie.html'">O systemie</li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <div class="top-meta">
+                <div class="breadcrumbs">Strona Główna / <span>Szlaki Migracyjne</span></div>
+                <div id="site-refresh-date" class="refresh-top-date"></div>
+            </div>
+
+            <header class="dashboard-header">
+                <h1>Kierunki i Przepływy Migracyjne</h1>
+                <p>Analiza korytarzy migracyjnych z wykorzystaniem diagramu Sankeya oraz podziału na kraje UE i spoza Unii.</p>
+            </header>
+
+            <div class="control-bar">
+                <button class="btn-instruction">
+                    <span class="material-symbols-outlined">help</span> Instrukcja
+                </button>
+                
+                <div class="years-filter">
+                <button class="year-btn active" data-year="all">Wszystkie</button>    
+                <button class="year-btn" data-year="2015">2015</button>
+                <button class="year-btn" data-year="2016">2016</button>
+                <button class="year-btn" data-year="2017">2017</button>
+                <button class="year-btn" data-year="2018">2018</button>
+                <button class="year-btn" data-year="2019">2019</button>
+                <button class="year-btn" data-year="2020">2020</button>
+                <button class="year-btn" data-year="2021">2021</button>
+                <button class="year-btn" data-year="2022">2022</button>
+                <button class="year-btn" data-year="2023">2023</button>
+                <button class="year-btn" data-year="2024">2024</button>
+            </div>
+
+               <div class="export-actions">
+                <button id="export-pdf-btn" class="action-btn" title="Pobierz jako PDF">
+                    <span class="material-symbols-outlined">download</span>
+                </button>
+    
+                <button id="copy-link-btn" class="action-btn" title="Skopiuj link">
+                    <span class="material-symbols-outlined">link</span>
+                 </button>
+        </div>
+            </div>
+
+           <div class="dashboard-frame-container">
+   <iframe 
+    id="pbi-report-iframe" 
+    src="https://app.powerbi.com/view?r=eyJrIjoiNzkxZGRhMzYtZTM3NS00MzZhLWI2NGYtYzBlZWE1Y2VlMGQ4IiwidCI6IjQ4NDhiMWE5LWEyYTEtNDhmMC05ZDQwLTYwZjI3NTU3ZGI4NyJ9&pageName=97fa0a930528965a0774&navContentPaneEnabled=false&filterPaneEnabled=false" 
+    frameborder="0" 
+    width="100%" 
+    height="100%" 
+    allowFullScreen="true">
+</iframe>
+</div>
+        </main>
+    </div>
+
+    <script src="./szlaki.js"></script>
+
+    <div id="instruction-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Instrukcja obsługi panelu</h2>
+            
+            <div class="instruction-item">
+                <div class="bullet"></div>
+                <div class="text-content">
+                    <h3>Diagram Sankeya (Przepływy)</h3>
+                    <p>Kliknij w linię przepływu. Wszystkie inne wykresy pokażą dane tylko dla tego konkretnego szlaku.</p>
+                </div>
+            </div>
+
+            <div class="instruction-item">
+                <div class="bullet"></div>
+                <div class="text-content">
+                    <h3>Analiza pochodzenia (Unia vs Reszta Świata)</h3>
+                    <p>Użyj wykresu pierścieniowego ("Pączek"), aby błyskawicznie odfiltrować dane dla obywateli UE lub osób spoza Unii. To pozwoli Ci zrozumieć strukturę prawną migracji.</p>
+                </div>
+            </div>
+
+            <div class="instruction-item">
+                <div class="bullet"></div>
+                <div class="text-content">
+                    <h3>Interaktywna selekcja państw</h3>
+                    <p>Wybierz konkretne państwo na mapie lub liście. System automatycznie przeliczy całkowitą migrację i strukturę wiekową dla wybranego regionu в czasie rzeczywistym.</p>
+                </div>
+            </div>
+
+            <button id="close-modal-btn" class="modal-close-btn">Rozumiem, zamknij</button>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MigraStat UE - Strona Główna</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="top-navbar">
+        <div class="logo">MigraStat <span>UE</span></div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Strona Główna</a></li>
+            <li><a href="obywatelstwo.html">Obywatelstwo</a></li>
+            <li><a href="szlaki.html">Szlaki Migracyjne</a></li>
+            <li><a href="naturalizacja.html">Naturalizacja</a></li>
+            <li><a href="osystemie.html">O systemie</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero-section">
+        <h1>System Monitorowania Migracji<br>w Unii Europejskiej</h1>
+        <p>Interaktywna platforma analityczna oparta na danych Eurostatu (2015-2024)</p>
+        <button class="btn-primary" onclick="location.href='obywatelstwo.html'">Rozpocznij analizę</button>
+    </section>
+
+    <section class="features-section">
+        <div class="feature-box">
+            <div class="green-line"></div>
+            <h3>Automatyzacja ETL</h3>
+            <p>Pobieranie danych przez API<br>bezpośrednio z baz Eurostatu.</p>
+        </div>
+        <div class="feature-box">
+            <div class="green-line"></div>
+            <h3>Analiza Wielowymiarowa</h3>
+            <p>Interaktywne raporty Power BI z<br>zaawansowaną cross-filtracją</p>
+        </div>
+        <div class="feature-box">
+            <div class="green-line"></div>
+            <h3>Skala Makro</h3>
+            <p>Analiza dynamiki we wszystkich 27<br>państwach UE na jednej platformie</p>
+        </div>
+    </section>
+
+   <section class="numbers-section">
+        <div class="number-box">
+            <div class="big-number">27</div>
+            <div class="stat-label">ANALIZOWANYCH PAŃSTW UE</div>
+        </div>
+        
+        <div class="number-box center-number">
+            <div class="big-number"><span class="tilde">~</span>50<span class="unit">Mln</span></div>
+            <div class="stat-label">ZAREJESTROWANYCH MIGRACJI</div>
+        </div>
+        
+        <div class="number-box">
+            <div class="big-number">10</div>
+            <div class="stat-label">LAT DANYCH HISTORYCZNYCH</div>
+        </div>
+    </section>
+
+    <section class="cards-section">
+        <h2>Wybierz panel analityczny</h2>
+        <p class="subtitle">Wybierz moduł, aby rozpocząć eksplorację danych w Power BI</p>
+        
+        <div class="cards-container">
+            <div class="card">
+                <div class="icon-box">♀/♂</div>
+                <h3>Kto imigruje?</h3>
+                <p>Analiza obywatelstwa i demografii</p>
+                <button class="btn-outline" onclick="location.href='obywatelstwo.html'">Zobacz raport</button>
+            </div>
+            
+            <div class="card card-active">
+                <div class="icon-box">UE</div>
+                <h3>Skąd przybywają?</h3>
+                <p>Mapowanie głównych szlaków i kierunków przepływu ludności</p>
+                <button class="btn-outline" onclick="location.href='szlaki.html'">Zobacz raport</button>
+            </div>
+
+            <div class="card">
+                <div class="icon-box">ID</div>
+                <h3>Kto zostaje?</h3>
+                <p>Analiza procesów naturalizacji i nabywania obywatelstwa</p>
+                <button class="btn-outline" onclick="location.href='naturalizacja.html'">Zobacz raport</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-left">Uniwersytet Łódzki</div>
+        <div class="footer-right">Źródło danych: Eurostat API | 2026</div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MigraStat UE - Obywatelstwo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body class="dashboard-body">
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-logo">MigraStat <span>UE</span></div>
+            <ul class="menu">
+                <li onclick="location.href='index.html'">Strona Główna</li>
+                <li class="active">Obywatelstwo</li>
+                <li onclick="location.href='szlaki.html'">Szlaki Migracyjne</li>
+                <li onclick="location.href='naturalizacja.html'">Naturalizacja </li>
+                <li onclick="location.href='osystemie.html'">O systemie</li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <div class="top-meta">
+                <div class="breadcrumbs">Strona Główna / <span>Obywatelstwo</span></div>
+                <div id="site-refresh-date" class="refresh-top-date"></div>
+            </div>
+
+            <header class="dashboard-header">
+                <h1>Portret Imigranta: Obywatelstwo</h1>
+                <p>Interaktywny panel demograficzny z automatyczną narracją danych. Wybierz państwo, aby dostosować wykresy oraz wygenerować natychmiastowe wnioski o maksimach i minimach migracyjnych.</p>
+            </header>
+
+            <div class="control-bar">
+                <button class="btn-instruction">
+                    <span class="material-symbols-outlined">help</span> Instrukcja
+                </button>
+                
+                <div class="years-filter">
+                <button class="year-btn active" data-year="all">Wszystkie</button>    
+                <button class="year-btn" data-year="2015">2015</button>
+                <button class="year-btn" data-year="2016">2016</button>
+                <button class="year-btn" data-year="2017">2017</button>
+                <button class="year-btn" data-year="2018">2018</button>
+                <button class="year-btn" data-year="2019">2019</button>
+                <button class="year-btn" data-year="2020">2020</button>
+                <button class="year-btn" data-year="2021">2021</button>
+                <button class="year-btn" data-year="2022">2022</button>
+                <button class="year-btn" data-year="2023">2023</button>
+                <button class="year-btn" data-year="2024">2024</button>
+            </div>
+
+               <div class="export-actions">
+                <button id="export-pdf-btn" class="action-btn" title="Pobierz jako PDF">
+                    <span class="material-symbols-outlined">download</span>
+                </button>
+    
+                <button id="copy-link-btn" class="action-btn" title="Skopiuj link">
+                    <span class="material-symbols-outlined">link</span>
+                 </button>
+        </div>
+            </div>
+
+           <div class="dashboard-frame-container">
+  <iframe 
+    id="pbi-report-iframe" 
+    src="https://app.powerbi.com/view?r=eyJrIjoiNzkxZGRhMzYtZTM3NS00MzZhLWI2NGYtYzBlZWE1Y2VlMGQ4IiwidCI6IjQ4NDhiMWE5LWEyYTEtNDhmMC05ZDQwLTYwZjI3NTU3ZGI4NyJ9&pageName=b9c864b2a59c15433e03&navContentPaneEnabled=false&filterPaneEnabled=false" 
+    frameborder="0" 
+    width="100%" 
+    height="100%" 
+    allowFullScreen="true">
+</iframe>>
+</div>
+</div>
+        </main>
+    </div>
+
+    <script src="./obywatelstwo.js"></script>
+
+    <div id="instruction-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Instrukcja obsługi panelu</h2>
+            
+            <div class="instruction-item">
+                <div class="bullet"></div>
+                <div class="text-content">
+                    <h3>Dynamiczna selekcja kraju</h3>
+                    <p>Kliknij dowolne państwo na mapie lub liście. Cały panel natychmiast dostosuje się, pokazując strukturę demograficzną i trendy wyłącznie dla wybranego regionu.</p>
+                </div>
+            </div>
+
+            <div class="instruction-item">
+                <div class="bullet"></div>
+                <div class="text-content">
+                    <h3>Inteligentna narracja (Smart Narrative)</h3>
+                    <p>System sam analizuje dane w czasie rzeczywistym, wskazując dokładny rok z maksymalnym oraz minimalnym napływem imigrantów dla wybranego kraju.</p>
+                </div>
+            </div>
+
+            <div class="instruction-item">
+                <div class="bullet"></div>
+                <div class="text-content">
+                    <h3>Eksport danych</h3>
+                    <p>Użyj ikon w prawym górnym rogu, aby pobrać widok jako raport PDF lub surowe dane do pliku CSV.</p>
+                </div>
+            </div>
+
+            <button id="close-modal-btn" class="modal-close-btn">Rozumiem, zamknij</button>
+        </div>
+    </div>
+</body>
+</html>
